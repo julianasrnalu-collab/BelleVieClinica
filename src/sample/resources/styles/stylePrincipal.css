@@ -1,0 +1,132 @@
+/* ---------------------------------------------------
+   🌸 ESTILO BASE
+--------------------------------------------------- */
+.root {
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-background-color: #fafafa;
+}
+
+/* ---------------------------------------------------
+   🎀 BARRA SUPERIOR
+--------------------------------------------------- */
+.top-bar {
+    -fx-background-color: linear-gradient(to right, #ff80ab, #ffd180);
+    -fx-padding: 12 22;
+    -fx-alignment: center-left;
+    -fx-background-radius: 0 0 10 10;
+}
+
+.titulo-barra {
+    -fx-font-size: 20px;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-letter-spacing: 1px;
+}
+
+/* Botões de controle (fechar) */
+.btn-fechar {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-padding: 5 10;
+    -fx-cursor: hand;
+    -fx-background-radius: 5;
+}
+
+.btn-fechar:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.15);
+    -fx-text-fill: #333;
+}
+
+.btn-fechar:pressed {
+    -fx-background-color: rgba(255, 255, 255, 0.30);
+}
+
+/* ---------------------------------------------------
+   📌 MENU LATERAL
+--------------------------------------------------- */
+.menu-lateral {
+    -fx-background-color: white;
+    -fx-padding: 25 10;
+    -fx-pref-width: 210;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.12), 10, 0.2, 0, 2);
+    -fx-background-radius: 10;
+}
+
+.menu-item {
+    -fx-padding: 10 12;
+    -fx-background-radius: 12;
+    -fx-cursor: hand;
+    -fx-spacing: 10;
+}
+
+.menu-item:hover {
+    -fx-background-color: linear-gradient(to right, #ffe0eb, #fff2c9);
+}
+
+.menu-icon {
+    -fx-font-size: 17px;
+    -fx-text-fill: #ff80ab;
+}
+
+.menu-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #444;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-alignment: center-left;
+    -fx-padding: 0;
+}
+
+/* ---------------------------------------------------
+   🔍 CAMPO DE PESQUISA
+--------------------------------------------------- */
+.campo-pesquisa {
+    -fx-background-radius: 10;
+    -fx-background-color: white;
+    -fx-border-color: #ddd;
+    -fx-border-radius: 10;
+    -fx-padding: 8 12;
+    -fx-font-size: 14px;
+}
+
+.campo-pesquisa:focused {
+    -fx-border-color: #ff80ab;
+}
+
+/* ---------------------------------------------------
+   🏷️ ÁREA CENTRAL
+--------------------------------------------------- */
+.area-central {
+    -fx-background-color: white;
+    -fx-padding: 35;
+    -fx-background-radius: 12;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.05), 8, 0.2, 0, 2);
+}
+
+.titulo-principal {
+    -fx-font-size: 22px;
+    -fx-text-fill: #333;
+    -fx-font-weight: bold;
+    -fx-padding: 0 0 10 0;
+}
+
+/* ---------------------------------------------------
+   ✨ ESTILO GLOBAL PARA BOTÕES
+--------------------------------------------------- */
+.button {
+    -fx-cursor: hand;
+    -fx-background-radius: 6;
+    -fx-padding: 8 18;
+    -fx-font-size: 14px;
+}
+
+.button:hover {
+    -fx-background-color: rgba(212,175,55,0.18);
+    -fx-text-fill: #000;
+}
+
+.button:pressed {
+    -fx-background-color: rgba(212,175,55,0.35);
+}

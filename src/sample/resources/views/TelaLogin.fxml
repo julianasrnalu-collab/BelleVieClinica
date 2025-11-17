@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="400" prefWidth="600" styleClass="root" stylesheets="@../styles/styleLogin.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="sample.controller.LoginController">
+
+   <HBox spacing="0" AnchorPane.bottomAnchor="0" AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0" AnchorPane.topAnchor="0">
+
+      <!-- 🟡 Painel Esquerdo -->
+      <AnchorPane fx:id="paneEsquerdo" prefHeight="400" prefWidth="250" styleClass="left-pane">
+
+         <StackPane alignment="CENTER" AnchorPane.bottomAnchor="0" AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0" AnchorPane.topAnchor="0">
+            <Label styleClass="brand" text="BelleVie" />
+         </StackPane>
+      </AnchorPane>
+
+      <!-- ⚪ Painel Direito -->
+      <AnchorPane prefWidth="350" styleClass="right-pane">
+
+         <!-- 🔹 Formulário centralizado -->
+         <StackPane alignment="CENTER" pickOnBounds="false" AnchorPane.bottomAnchor="0" AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0" AnchorPane.topAnchor="0">
+
+            <VBox alignment="CENTER" prefHeight="350" prefWidth="300" spacing="20">
+      
+               <!-- 🔹 Botões no canto superior direito -->
+               <HBox alignment="CENTER_RIGHT" spacing="6" style="-fx-background-color: transparent;">
+      
+                  <Button fx:id="btnMinimizar" onAction="#minimizarL" style="-fx-background-color: transparent;                            -fx-text-fill: #D4AF37;                            -fx-font-size: 18px;                            -fx-font-weight: bold;" text="–" />
+      
+                  <Button fx:id="btnFechar" onAction="#fecharL" style="-fx-background-color: transparent;                            -fx-text-fill: #D4AF37;                            -fx-font-size: 16px;                            -fx-font-weight: bold;" text="X" />
+               </HBox>
+
+               <Label styleClass="titulo" text="Login" />
+               <TextField fx:id="txtUsuario" promptText="Enter Login" styleClass="input" />
+
+               <PasswordField fx:id="txtSenha" promptText="Enter Password" styleClass="input" />
+
+               <Label fx:id="lblMensagem" styleClass="mensagem" text="" />
+
+               <Button onAction="#entrar" styleClass="botao-login" text="Login" />
+            </VBox>
+
+         </StackPane>
+
+      </AnchorPane>
+
+   </HBox>
+</AnchorPane>

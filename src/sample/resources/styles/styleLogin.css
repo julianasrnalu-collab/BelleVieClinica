@@ -1,0 +1,118 @@
+/* -------------------------------------------
+   🌟 ESTILO BASE
+------------------------------------------- */
+.root {
+    -fx-font-family: "Segoe UI", sans-serif;
+
+    /* Fundo geral suave para a tela sem bordas */
+    -fx-background-color: linear-gradient(to right, #1a1a1a, #2e2e2e);
+    -fx-background-radius: 10;
+}
+
+/* -------------------------------------------
+   🎨 PAINEL ESQUERDO (GRADIENTE / LOGO)
+------------------------------------------- */
+.left-pane {
+    -fx-background-color: linear-gradient(to bottom right, #ff80ab, #ffd180);
+    -fx-background-radius: 25 0 0 25;
+}
+
+.brand {
+    -fx-font-size: 28px;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-letter-spacing: 1px;
+}
+
+/* -------------------------------------------
+   🧊 PAINEL DIREITO
+------------------------------------------- */
+.right-pane {
+    -fx-background-color: white;
+    -fx-background-radius: 0 25 25 0;
+    -fx-padding: 45 50;
+    -fx-alignment: center;
+}
+
+/* -------------------------------------------
+   ✏️ CAMPOS DE TEXTO
+------------------------------------------- */
+.input {
+    -fx-background-color: transparent;
+    -fx-border-width: 0 0 2 0;
+    -fx-border-color: #ff80ab;
+    -fx-font-size: 15px;
+
+    -fx-text-fill: #333;
+    -fx-prompt-text-fill: #999;
+
+    -fx-padding: 8 4;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+.input:focused {
+    -fx-border-color: #ffd180;
+}
+
+/* -------------------------------------------
+   🔘 BOTÃO LOGIN
+------------------------------------------- */
+.botao-login {
+    -fx-background-color: linear-gradient(to right, #ff80ab, #ffd180);
+    -fx-text-fill: #333;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+
+    -fx-background-radius: 12;
+    -fx-padding: 12 30;
+
+    -fx-cursor: hand;
+    -fx-border-color: transparent;
+
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.18), 8, 0.2, 0, 2);
+}
+
+.botao-login:hover {
+    -fx-background-color: linear-gradient(to right, #ff9bbd, #ffe8aa);
+}
+
+.botao-login:pressed {
+    -fx-background-color: linear-gradient(to right, #ff6fa2, #ffd180);
+}
+
+/* -------------------------------------------
+   📝 TÍTULOS E MENSAGENS
+------------------------------------------- */
+.titulo {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #444;
+}
+
+.mensagem {
+    -fx-font-size: 13px;
+    -fx-text-fill: #D4AF37;
+}
+
+/* -------------------------------------------
+   ❌ BOTÕES DE FECHAR / MINIMIZAR
+------------------------------------------- */
+#btnFechar, #btnMinimizar {
+    -fx-background-color: transparent;
+    -fx-text-fill: #D4AF37;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-padding: 5;
+    -fx-cursor: hand;
+}
+
+#btnFechar:hover, #btnMinimizar:hover {
+    -fx-text-fill: white;
+    -fx-background-color: rgba(212,175,55,0.25);
+    -fx-background-radius: 5;
+}
+
+#btnFechar:pressed, #btnMinimizar:pressed {
+    -fx-background-color: rgba(212,175,55,0.45);
+}

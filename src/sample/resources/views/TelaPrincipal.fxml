@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane prefHeight="600" prefWidth="900" stylesheets="@../styles/stylePrincipal.css"
+            xmlns="http://javafx.com/javafx/17.0.12"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="sample.controller.TelaPrincipalController">
+
+    <!-- Barra superior -->
+    <top>
+        <HBox styleClass="top-bar" spacing="15" alignment="CENTER_LEFT">
+
+            <!-- 🟡 Título -->
+            <Label styleClass="titulo-barra" text="BelleVie - Sistema da Clínica" />
+
+            <!-- Espaço -->
+            <Region HBox.hgrow="ALWAYS" />
+
+            <!-- 🟡 Nome do usuário logado -->
+            <Label fx:id="lblNomeUsuario"
+                   styleClass="usuario-logado"
+                   text="Usuário" />
+
+            <!-- 🟣 Tipo do usuário (Administrador / Profissional) -->
+            <Label fx:id="lblTipoUsuario"
+                   styleClass="tipo-usuario"
+                   text="Tipo" />
+
+            <!-- 🟢 Campo de pesquisa -->
+            <TextField fx:id="campoPesquisa"
+                       promptText="Buscar..."
+                       styleClass="campo-pesquisa" />
+
+            <!-- 🔽 Minimizar -->
+            <Button fx:id="btnMinimizarPrincipal" text="–" onAction="#minimizarP"
+                    style="-fx-background-color: transparent; -fx-text-fill: white; -fx-font-size: 18px; -fx-font-weight: bold;" />
+
+            <!-- ❌ Fechar -->
+            <Button fx:id="btnFecharPrincipal" text="X" onAction="#fecharP"
+                    style="-fx-background-color: transparent; -fx-text-fill: white; -fx-font-size: 16px; -fx-font-weight: bold;" />
+
+        </HBox>
+    </top>
+
+    <!-- Menu lateral -->
+    <left>
+        <VBox prefHeight="551.0" prefWidth="240.0" spacing="12" styleClass="menu-lateral">
+
+            <HBox alignment="CENTER_LEFT" spacing="1" styleClass="menu-item">
+                <Button styleClass="menu-btn" text="Agenda" />
+            </HBox>
+
+            <HBox alignment="CENTER_LEFT" spacing="1" styleClass="menu-item">
+                <Button styleClass="menu-btn" text="Clientes" />
+            </HBox>
+
+            <HBox alignment="CENTER_LEFT" spacing="1" styleClass="menu-item">
+                <Button styleClass="menu-btn" text="Serviços" />
+            </HBox>
+
+            <HBox alignment="CENTER_LEFT" spacing="1" styleClass="menu-item">
+                <Button styleClass="menu-btn" text="Funcionários" />
+            </HBox>
+
+            <HBox alignment="CENTER_LEFT" spacing="1" styleClass="menu-item">
+                <Button styleClass="menu-btn" text="Estoque" />
+            </HBox>
+
+            <HBox alignment="CENTER_LEFT" spacing="1" styleClass="menu-item">
+                <Button styleClass="menu-btn" text="Relatórios" />
+            </HBox>
+
+        </VBox>
+    </left>
+
+    <!-- Conteúdo central -->
+    <center>
+        <AnchorPane styleClass="area-central">
+            <Label layoutX="30" layoutY="40" styleClass="titulo-prin
